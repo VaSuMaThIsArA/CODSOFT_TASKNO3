@@ -134,6 +134,10 @@ cursor: pointer;}
     font-size: 15px;
     font-family:monospace;
 }
+.kaapi p span{
+    font-size: 15px;
+    font-family:monospace;
+}
 h2  img{
     padding-top: 20px;
     height: 70px;
@@ -171,7 +175,7 @@ h2  img{
     gap:10rem;
     height: 550px;
     color: #3E2408;
-    background-image:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url("kaapi bg.jpeg");
+    background-image:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url("kaapibg.jpeg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -182,7 +186,7 @@ h2  img{
     background:#fdd38b;
     height: 520px;
     padding: 50px 0;
-   background-image:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url("offer\ bg.jpeg");
+   background-image:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url("offerbg.jpeg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -222,7 +226,7 @@ h2  img{
 }
 .Testimonial{
     height: 500px;
-    background-image:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url("Testimonial\ bg.jpeg");
+    background-image:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url("Testimonialbg.jpeg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
