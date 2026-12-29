@@ -633,6 +633,9 @@ cursor: pointer;}
         justify-content: space-between;
         padding: 10px 40px;
     }
+    .siteheader h1{
+        padding-left: 10px;
+    }
     #menu-toggle {
     display: none;
     
@@ -647,6 +650,7 @@ cursor: pointer;}
         align-items: center;
         justify-content: flex-end;
         gap: 35px;
+        margin-left: 20%;
     }
 
     .main-nav a {
