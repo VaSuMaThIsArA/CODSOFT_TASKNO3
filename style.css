@@ -573,6 +573,7 @@ cursor: pointer;}
         justify-content:center;
         padding:30px;
         padding-left:40px;
+        height:600px
     }
     #testimonial img{
         display:flex;
